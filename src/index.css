@@ -1,0 +1,28 @@
+.link {
+  color: white;
+  text-decoration: none;
+  transition: font-weight 0.3s;
+}
+
+.link:hover {
+  font-weight: bold;
+}
+
+body.light {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #eeeeee;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
