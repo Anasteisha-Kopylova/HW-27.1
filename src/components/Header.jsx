@@ -4,29 +4,29 @@ import ToggleTheme from "./ToggleTheme";
 
 export default function Header() {
   return (
-    <header style={{ backgroundColor: "#007bff", padding: "1rem" }}>
-     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-      <nav>
-        <ul style={{ display: "flex", gap: "1rem", listStyle: "none", margin: 0 }}>
-          <li>
-            <Link to="/home" className="link">
-              Головна
-            </Link>
-          </li>
-          <li>
-            <Link to="/contact" className="link">
-              Контакти
-            </Link>
-          </li>
-          <li>
-            <Link to="/about" className="link">
-              Про мене
-            </Link>
-          </li>
-        </ul>
-      </nav>
-       <ToggleTheme />
-       </div>
+    <header className="bg-primary p-3">
+      <div className="d-flex justify-content-between align-items-center">
+        <nav>
+          <ul className="d-flex gap-3 list-unstyled m-0">
+            <li>
+              <Link to="/home" className="link-light text-decoration-none">
+                Головна
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="link-light text-decoration-none">
+                Контакти
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" className="link-light text-decoration-none">
+                Про мене
+              </Link>
+            </li>
+          </ul>
+        </nav>
+        <ToggleTheme />
+      </div>
     </header>
   );
 }
